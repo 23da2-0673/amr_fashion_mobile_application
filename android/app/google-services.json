@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "36878443558",
+    "project_id": "amr-fashion",
+    "storage_bucket": "amr-fashion.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:36878443558:android:a74f0ba3db3872a20ab2e7",
+        "android_client_info": {
+          "package_name": "com.example.amr_fashion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_L0E4SymRFsHt-ksn9lZrLg6zLSnAS-8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
